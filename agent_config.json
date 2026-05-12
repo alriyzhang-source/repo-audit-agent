@@ -1,0 +1,9 @@
+{
+  "project_name": "RepoAudit Agent",
+  "applicant": "张君鹏",
+  "goal": "构建一个可运行的多 Agent 项目审查工具，用于自动生成项目交付前的质量检查报告和证明材料。",
+  "risk_keywords": ["TODO", "FIXME", "xxx", "占位", "password", "secret", "api_key", "token"],
+  "required_files": ["README.md"],
+  "large_file_mb": 5
+}
+

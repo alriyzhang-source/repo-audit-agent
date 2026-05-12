@@ -1,0 +1,58 @@
+{
+  "plan": {
+    "target": "C:\\Users\\asus\\Documents\\Codex\\2026-05-12\\c-users-asus-desktop\\repo_audit_agent\\sample_project",
+    "checks": [
+      "扫描目录结构和文件类型",
+      "识别关键交付文件",
+      "检查 TODO、占位符和疑似敏感信息",
+      "生成项目质量评分",
+      "生成交付报告和证明材料"
+    ]
+  },
+  "scan": {
+    "file_count": 5,
+    "total_kb": 1.46,
+    "suffixes": [
+      [
+        ".md",
+        2
+      ],
+      [
+        ".py",
+        2
+      ],
+      [
+        ".txt",
+        1
+      ]
+    ],
+    "key_files": {
+      "README.md": true
+    },
+    "files": [
+      "README.md",
+      "requirements.txt",
+      "smart_notes.py",
+      "docs\\usage.md",
+      "tests\\test_smart_notes.py"
+    ]
+  },
+  "review": {
+    "score": 90,
+    "risks": [
+      "发现 2 处 TODO/占位符/敏感词命中，需要人工复核。"
+    ],
+    "keyword_hits": [
+      {
+        "file": "smart_notes.py",
+        "keyword": "TODO"
+      },
+      {
+        "file": "smart_notes.py",
+        "keyword": "token"
+      }
+    ],
+    "large_files": []
+  },
+  "generated_at": "2026-05-12T14:34:31"
+}
